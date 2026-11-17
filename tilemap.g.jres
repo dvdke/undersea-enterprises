@@ -22,6 +22,92 @@
         "tilemapTile": true,
         "displayName": "myTile1"
     },
+    "tile4": {
+        "data": "hwQQABAAAADv/u7/7v/v/v//7u/u/u/+/v/v7+7+/+/+7v//7v//7v/u///////u/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////w==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile0"
+    },
+    "tile5": {
+        "data": "hwQQABAAAADv/u7/7/7/7///7u/+/+/+/v/v7/7u7/7+7v///+7////u/////+7/////////7v/////////v/v///////+/+/////////////////////v///////////////////////////////////////////////////////////////w==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile2"
+    },
+    "tile6": {
+        "data": "hwQQABAAAADv/u7/7/7/7v//7u/+/+///v/v7/7u7/7+7v///+7////u/////+7/////////7v/////////v/v///////+/+////////////////////7v/////////u////////////////////7////////+/v////////7///////////7g==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile3"
+    },
+    "level3Center1": {
+        "id": "level3Center1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAwYTAwMDgwMDA0MDAwMDAwMDAwMDAwMDAwZTEwMDgwMDAwMDAwMDAwMDAwMDBlMTAwOTAwMDAwMDAwMDAwMDAwMGQwZjA1MDAwMDAwMDAwMDAwMDAwMDExMDQwMDAwMDAwMDAwMDAwMDAwMTIwNDAwMDAwMDAwMDAwMDAwMDEwMjA0MGEwYzBiMDcwMDAwMDAwMDAwMDMwNjA2MDYwNjA1MDAwMDAwMDAwMjAwMDAwMDIyMDIwMDAwMDAyMjAyMDAwMDAwMjIwMjAwMDAwMDIwMDIwMDAwMDAyMDAyMDAwMDAwMjIwMjAwMDAwMDAwMjIyMjIyMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "myTiles.tile2",
+            "myTiles.tile3",
+            "sprites.dungeon.darkGroundSouthWest1",
+            "sprites.dungeon.darkGroundEast",
+            "sprites.dungeon.darkGroundNorthEast0",
+            "sprites.dungeon.darkGroundNorth",
+            "sprites.dungeon.chestClosed",
+            "sprites.dungeon.darkGroundSouthEast0",
+            "sprites.dungeon.doorLockedEast",
+            "sprites.builtin.coral0",
+            "sprites.builtin.coral2",
+            "sprites.builtin.coral5",
+            "sprites.dungeon.darkGroundSouthWest0",
+            "sprites.dungeon.darkGroundWest",
+            "sprites.dungeon.darkGroundSouth",
+            "sprites.dungeon.darkGroundCenter",
+            "sprites.builtin.forestTiles5",
+            "myTiles.tile6"
+        ],
+        "displayName": "level3Center"
+    },
+    "level3Right1": {
+        "id": "level3Right1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAwYTAwMDgwMDA2MDUwMDAwMDAwMDAwMDAwOTA2MDYwNTAwMDAwYzBjMDAwMDA5MDYwNzA4MDAwMDBhMDQwMDAwMGIwNzAwMDAwMDAwMDkwNTAwMDAwMDAwMGMwYzAwMDAwOTA1MDAwMDAwMDAwMzA0MDAwMDA5MDUwMDAwMDAwMDA2MDUwMDAwMDkwNTAwMDAwMTAyMDYwNTAwMDAwOTA1MDAwMDAwMGQyMjAwMDAwMDIyMjIwMDAwMDAyMjIyMDAyMjAwMjIwMDAwMjIwMDAwMDAwMDIyMDAwMDIyMDAyMjAwMDAyMjAwMjIwMDIyMjIwMDIyMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "myTiles.tile2",
+            "myTiles.tile3",
+            "sprites.dungeon.darkGroundNorth",
+            "sprites.dungeon.darkGroundNorthEast0",
+            "sprites.dungeon.darkGroundEast",
+            "sprites.dungeon.darkGroundCenter",
+            "sprites.dungeon.darkGroundSouth",
+            "sprites.dungeon.darkGroundSouthEast0",
+            "sprites.dungeon.darkGroundWest",
+            "sprites.dungeon.darkGroundNorthWest0",
+            "sprites.dungeon.darkGroundSouthWest0",
+            "sprites.builtin.coral4",
+            "sprites.dungeon.chestClosed"
+        ],
+        "displayName": "level3Right"
+    },
+    "level3Left1": {
+        "id": "level3Left1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAwYTAwMDgwMDAwMDAwMDAwMDAwMDAwMDAwMDAyMDAwMDAwMDAwMDAwMDAwMDAwMDYwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA1MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwOTA4MDgwODBhMDAwNzAwMDAwMDAxMDMwMzAzMDMwMzAzMDAwMDAwMDIwNDA0MDQwNDA0MDQwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.dungeon.darkGroundNorthWest0",
+            "sprites.dungeon.darkGroundWest",
+            "sprites.dungeon.darkGroundNorth",
+            "sprites.dungeon.darkGroundCenter",
+            "myTiles.tile2",
+            "sprites.dungeon.darkGroundSouthWest0",
+            "sprites.dungeon.chestClosed",
+            "sprites.builtin.coral4",
+            "sprites.builtin.coral3",
+            "sprites.builtin.coral5"
+        ],
+        "displayName": "level3Left"
+    },
     "level2Room1": {
         "id": "level2Room1",
         "mimeType": "application/mkcd-tilemap",

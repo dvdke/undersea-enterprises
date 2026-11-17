@@ -16,22 +16,16 @@ controller.B.onEvent(ControllerButtonEvent.Pressed, function () {
         key.setPosition(155, 40)
     }
     // CHEST OPENING LEVEL 2 ROOM 2
-    if (currentLevel == 2 && currentRoom == 2 &&
-        !level2Room2ChestOpened &&
-        tiles.tileAtLocationEquals(
-            player1.tilemapLocation(), sprites.dungeon.chestClosed)) {
-
-            tiles.setTileAt(tiles.getTileLocation(9, 4), assets.tile`myTile`)
-    level2Room2ChestOpened = true
-
-    keyfollow = false
-    if (key) {
-        key.destroy()
-    }
-
-    shovel.setImage(assets.image`Shovel`)
-    shovelfollow = true
-    level2Room2LootCollected = true
+    if (currentLevel == 2 && currentRoom == 2 && !(level2Room2ChestOpened) && tiles.tileAtLocationEquals(player1.tilemapLocation(), sprites.dungeon.chestClosed)) {
+        tiles.setTileAt(tiles.getTileLocation(9, 4), assets.tile`myTile`)
+        level2Room2ChestOpened = true
+        keyfollow = false
+        if (key) {
+            key.destroy()
+        }
+        shovel.setImage(assets.image`Shovel`)
+        shovelfollow = true
+        level2Room2LootCollected = true
     }
     // SHOVEL DIGGING LOGIC
     if (shovelfollow == true) {
@@ -136,15 +130,12 @@ function Start_Level_Two () {
     game.showLongText("Level Two", DialogLayout.Center)
     currentRoom = 1
 }
-function Start_Level_Two_Room_Two() {
+function Start_Level_Two_Room_Two () {
     currentRoom = 2
     player1.setVelocity(0, 0)
     tiles.setCurrentTilemap(tilemap`level2Room2`)
-    tiles.placeOnTile(player1, tiles.getTileLocation(0,4))
+    tiles.placeOnTile(player1, tiles.getTileLocation(0, 4))
 }
-let level2Room2LootCollected = false
-let level2Room2ChestOpened = false
-let currentRoom = 0
 let playerLocation: tiles.Location = null
 let startingMenu: Sprite = null
 let tutorialComplete = ""
@@ -156,7 +147,6 @@ let helpMenu: Sprite = null
 let rowDistance = 0
 let columnDistance = 0
 let playerTile: tiles.Location = null
-let keyfollow = false
 let dugLocations: tiles.Location[] = []
 let dirtLocation: tiles.Location = null
 let row = 0
@@ -166,17 +156,19 @@ let key: Sprite = null
 let currentLevel = 0
 let shovel: Sprite = null
 let player1: Sprite = null
+let level2Room2LootCollected = false
+let level2Room2ChestOpened = false
+let keyfollow = false
+let currentRoom = 0
 currentRoom = 0
 keyfollow = false
 level2Room2ChestOpened = false
 level2Room2LootCollected = false
-
 Main_Menu()
 music.stopAllSounds()
 scene.setBackgroundImage(assets.image`bg`)
 player1 = sprites.create(assets.image`transparent1`, SpriteKind.Player)
 shovel = sprites.create(assets.image`transparent`, SpriteKind.tool)
-
 game.onUpdate(function () {
     if (currentLevel == 1) {
         playerLocation = player1.tilemapLocation()
@@ -188,14 +180,11 @@ game.onUpdate(function () {
         }
     } else if (currentLevel == 2 && currentRoom == 1) {
         playerLocation = player1.tilemapLocation()
-
-        if (playerLocation.column == 9 &&
-            playerLocation.row == 5) { 
+        if (playerLocation.column == 9 && playerLocation.row == 5) {
             Start_Level_Two_Room_Two()
         }
     }
     playerLocation = player1.tilemapLocation()
-
     if (currentLevel == 2 && currentRoom == 2 && level2Room2ChestOpened == true && level2Room2LootCollected == true && playerLocation.row == 7 && (playerLocation.column == 2 || playerLocation.column == 3 || playerLocation.column == 4)) {
         // Player finishes the game
         music.stopAllSounds()
