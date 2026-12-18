@@ -108,6 +108,31 @@
         ],
         "displayName": "level3Left"
     },
+    "level1": {
+        "id": "level1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAwYTAwMDgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwYjBhMDAwMDAwMDAwMDAwMDAwNTAyMDMwMDAwMDAwMDAwMDAwMDA5MDgwNzAwMDAwMDAwMDAwMDAwMDYwMTA0MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDEwMDAwMDAwMGMwYzBjMDAwMDAwMDIwMjAyMDIwMjAyMDMwZDBmMGUwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMjAyMjAwMDAwMDIwMjIwMDAwMDAyMDIyMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMjIyMjIyMjIyMg==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.dungeon.darkGroundSouth",
+            "sprites.dungeon.darkGroundNorth",
+            "sprites.dungeon.darkGroundNorthEast0",
+            "sprites.dungeon.darkGroundSouthEast0",
+            "sprites.dungeon.darkGroundNorthWest0",
+            "sprites.dungeon.darkGroundSouthWest0",
+            "sprites.dungeon.darkGroundEast",
+            "sprites.dungeon.darkGroundCenter",
+            "sprites.dungeon.darkGroundWest",
+            "sprites.builtin.coral2",
+            "sprites.builtin.coral1",
+            "sprites.builtin.coral0",
+            "sprites.builtin.forestTiles5",
+            "sprites.builtin.forestTiles7",
+            "sprites.builtin.forestTiles6",
+            "sprites.dungeon.chestClosed"
+        ],
+        "displayName": "level1Blocked"
+    },
     "level2Room1": {
         "id": "level2Room1",
         "mimeType": "application/mkcd-tilemap",
@@ -140,31 +165,6 @@
             "sprites.builtin.forestTiles7"
         ],
         "displayName": "level2Room2"
-    },
-    "level1": {
-        "id": "level1",
-        "mimeType": "application/mkcd-tilemap",
-        "data": "MTAwYTAwMDgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwYjBhMDAwMDAwMDAwMDAwMDAwNTAyMDMwMDAwMDAwMDAwMDAwMDA5MDgwNzAwMDAwMDAwMDAwMDAwMDYwMTA0MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDEwMDAwMDAwMGMwYzBjMDAwMDAwMDIwMjAyMDIwMjAyMDMwZDBmMGUwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMjAyMjAwMDAwMDIwMjIwMDAwMDAyMDIyMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMjIyMjIyMjIyMg==",
-        "tileset": [
-            "myTiles.transparency16",
-            "sprites.dungeon.darkGroundSouth",
-            "sprites.dungeon.darkGroundNorth",
-            "sprites.dungeon.darkGroundNorthEast0",
-            "sprites.dungeon.darkGroundSouthEast0",
-            "sprites.dungeon.darkGroundNorthWest0",
-            "sprites.dungeon.darkGroundSouthWest0",
-            "sprites.dungeon.darkGroundEast",
-            "sprites.dungeon.darkGroundCenter",
-            "sprites.dungeon.darkGroundWest",
-            "sprites.builtin.coral2",
-            "sprites.builtin.coral1",
-            "sprites.builtin.coral0",
-            "sprites.builtin.forestTiles5",
-            "sprites.builtin.forestTiles7",
-            "sprites.builtin.forestTiles6",
-            "sprites.dungeon.chestClosed"
-        ],
-        "displayName": "level1Blocked"
     },
     "Level2Start1": {
         "id": "Level2Start1",
